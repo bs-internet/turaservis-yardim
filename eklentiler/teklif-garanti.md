@@ -4,7 +4,7 @@
 
 Teklif, servis kaydına yazılmış kalemlerin o anki kopyasıdır. Kayıt sayfasından **Teklif gönder**:
 
-- Kayıt **Onay bekliyor** durumuna geçer; yanıt gelene kadar kalemler kilitlenir.
+- Kayıt **Onay bekliyor** durumuna geçer; yanıt gelene kadar kalemler ve arıza tespiti kilitlenir.
 - Her yeni teklif bir revizyondur; eskiler silinmez. Teklif çıktısı yazdırılabilir.
 
 ### Müşteri onayı {#onay}

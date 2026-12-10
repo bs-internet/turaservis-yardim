@@ -17,9 +17,9 @@ altında sekmeler vardır.
 
 | Durum | Gidilebilen | Kural |
 |---|---|---|
-| **Kabul edildi** | İşlemde | "İşleme al" düğmesi |
-| **İşlemde** | Hazır, ara durumlar | Kalemler bu durumda girilir. Ayara göre arıza tespiti girilmeden Hazır'a geçilmez |
-| **Hazır** | Teslim edildi, İşlemde (geri) | Teslim öncesi kontrol maddeleri işaretlenir; müşteriye "cihazınız hazır" e-postası gider |
+| **Kabul edildi** | İşlemde | "İşleme al" düğmesi. Kayıt bilgileri (şikâyet, arızalar, aksesuarlar, not) yalnız bu durumda düzenlenir |
+| **İşlemde** | Hazır, ara durumlar | Kalemler ve arıza tespiti bu durumda girilir. Ayara göre arıza tespiti girilmeden Hazır'a geçilmez |
+| **Hazır** | Teslim edildi, İşlemde (geri) | Teslim öncesi kontrol maddeleri işaretlenir; müşteriye "cihazınız hazır" e-postası gider. Kalem ve arıza tespiti değişmez; değiştirmek için kaydı İşlemde'ye alın |
 | **Teslim edildi** | — | Kayıt kapanır |
 
 Açık her adımdan **İptal** edilebilir; iptal nedeni zorunludur, kapanan kayıtta değişiklik

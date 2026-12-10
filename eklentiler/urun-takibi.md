@@ -39,11 +39,11 @@ gelen cihazın serviste geçen günleri satışın garanti bitişine bir kez ekl
 
 - **Cihaz durumu:** cihaz kartındaki **Cihaz durumu** kartından *Kullanım dışı* (geri alınabilir) ya
   da *İmha edildi* (belge no ile, geri alınmaz). Böyle bir cihazla servis kaydı açılmaz.
-- **Cihaz değişimi:** açık servis kaydında **Cihaz değişimi → Değiştir**: yeni seri aynı müşteriye
+- **Cihaz değişimi:** iş süren (Hazır olmamış, açık) servis kaydında **Cihaz değişimi → Değiştir**: yeni seri aynı müşteriye
   açılır, eskisi kullanım dışına alınır. Garanti ayara göre eskisinin bitişiyle sürer ya da değişim
   gününden yeniden başlar.
 - **Yedek cihaz:** **Yedek Cihazlar** havuzu (rafta / emanette / kullanım dışı). Servis kaydından
-  **Yedek cihaz → Ver** ile emanet verilir, **İade al** ile geri alınır. Emanetteki cihaz iade
+  **Yedek cihaz → Ver** ile emanet verilir (Hazır kayıtta verilmez), **İade al** ile geri alınır. Emanetteki cihaz iade
   alınmadan kayıt teslim edilmez.
 
 ## Raporlar → Ürünler {#rapor}
