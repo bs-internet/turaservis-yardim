@@ -2,33 +2,37 @@
 
 Sattığı ürüne servis veren işletme için: ürün kataloğu ve garanti süresi, satılan seri kaydı, servis
 kabulde seriden garantiyi bulma ve cihaz yaşam döngüsü. Menüde **Ürünler** grubu: **Ürün Kataloğu**,
-**Satışlar**, **Yedek Cihazlar**.
+**Satılan Ürünler**, **Yedek Cihazlar**.
 
 ## Ürün kataloğu {#katalog}
 
-Ad, kod, cihaz kategorisi ve markası, model ve **garanti süresi (ay)**. Kategori ve marka çekirdeğin
-cihaz tanımlarıdır: satılan ürün servise cihaz olarak gelir. Fiyat burada tutulmaz.
+Katalogda **model** durur, tek tek cihaz değil: ad, ürün kodu (model / stok kodu; seri no değil),
+cihaz kategorisi ve markası, model ve **garanti süresi (ay)**, yeni üründe 24 ay. Kategori ve marka
+çekirdeğin cihaz tanımlarıdır: satılan ürün servise cihaz olarak gelir. Fiyat burada tutulmaz. Ürünü
+açınca o modelden satılan ürünlerin son seri numaraları ve garanti durumları görünür; **Tümünü gör**
+Satılan Ürünler'i o ürünle süzer.
 
-## Satışlar {#satislar}
+## Satılan ürünler {#satislar}
 
-Satılan seri, ürün, satış tarihi, garanti bitişi, belge no ve müşteri (bayi satışında boş
-kalabilir). Garanti bitişi ürünün süresinden hesaplanır, elle değiştirilebilir. Aynı seri numaralı
+Her satır satılan bir ürün: seri no, ürün, satış tarihi, garanti bitişi, belge no ve müşteri (bayi
+satışında boş kalabilir). Garanti bitişi ürünün süresinden hesaplanır, elle değiştirilebilir. Aynı seri numaralı
 cihaz satışa kendiliğinden bağlanır. Liste garantide / dolmuş / garantisiz süzülür.
 
 ## Toplu içe aktarma {#ice-aktarma}
 
-Ürünler ve satışlar Excel (.xlsx), CSV ya da Excel'den kopyalanan satırlarla toplu eklenir. Önce
+Ürünler ve satılan ürünler Excel (.xlsx), CSV ya da Excel'den kopyalanan satırlarla toplu eklenir. Önce
 **önizleme**: her satırın ne olacağı (eklenecek / güncellenecek / atlanacak / hatalı) ve hata nedeni;
 sonra **içe aktar**. Hatalı satırlar yazılmaz. Bir seferde en çok 5.000 satır.
 
 - Ürün sütunları: Kod, Ad, Kategori, Marka, Model, Garanti (ay). Bulunamayan kategori ve marka eklenir.
-- Satış sütunları: Seri no, Ürün kodu, Satış tarihi, Garanti bitişi, Belge no, Müşteri (e-posta,
+- Satılan ürün sütunları: Seri no, Ürün kodu, Satış tarihi, Garanti bitişi, Belge no, Müşteri (e-posta,
   telefon ya da müşteri kodu).
 
 ## Servis kabulde {#kabul}
 
 Yeni cihazın seri numarası bir satışla eşleşirse kategori, marka ve model dolar ve **Satış kaydı
-bulundu** notu garanti durumunu gösterir. Kabul anındaki satış garantisi kayda dondurulur; kayıt
+bulundu** notu garanti durumunu gösterir; Teklif ve Garanti açıksa kabuldeki **Garanti durumu** da
+satıştan dolar. Kabul anındaki satış garantisi kayda dondurulur; kayıt
 sayfasında **Satış garantisi** kartı, servis listesinde süzgeci vardır. Fişte ve takip sayfasında
 ürün ve satış tarihi yazar.
 
