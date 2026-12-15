@@ -33,6 +33,21 @@ Teklif, servis kaydına yazılmış kalemlerin o anki kopyasıdır. Kayıt sayfa
 - **Müşteri rızası:** garantide gelen cihaz garanti dışına alınırsa müşteriden aynı yollarla onay
   istenir; onay gelene kadar kalem yazılmaz.
 
+### Garanti kapsamındaki kayıtta kalemler {#kalem-kapsami}
+
+Kayıt garanti kapsamındaysa (kabuldeki beyan ya da garanti kararı) her kalemin bir kapsamı vardır:
+
+- **Garantiden** (varsayılan): müşteriye ücretsizdir. Fişte, takip sayfasında, üye alanında ve
+  e-postada "Garanti kapsamında" notuyla **0 TL** yazılır.
+- **Ücretli:** garantinin karşılamadığı parça ya da müşterinin istediği ek ürün. Kalem formundaki
+  **Garanti kapsamı** seçiminden işaretlenir.
+
+Müşteri yalnız ücretli kalemleri öder; özette "Ücretsiz kalemler" satırı düşülür, alacaklar ve
+raporlar ödenecek tutarla hesaplanır. **Teklif yalnız ücretli kalemlere** gider: hepsi garantidense
+teklif gönderilemez. Garantili işte müşteri ek kalemi reddederse yalnız o kalem kalkar, garantili iş
+sürer ve servis ücreti yazılmaz. Kayıt sonradan garanti kapsamına alınırsa yazılmış kalemler
+garantiden sayılır; garanti dışına alınırsa hepsi ücretli olur.
+
 Servis listesinde **Garanti** ve **Onay** süzgeçleri, panoda **Onay bekleyen** kartı vardır.
 
 ## Ayarlar {#ayarlar}
