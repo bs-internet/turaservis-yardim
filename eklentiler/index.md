@@ -11,7 +11,7 @@ Tura Servis'in çekirdeği ücretsizdir ve tek kişinin çalıştığı bir serv
 | [Ürün Takibi](/eklentiler/urun-takibi) | Ürün kataloğu ve garanti süresi, satılan seri kaydı, cihaz değişimi, yedek cihaz |
 | [Yerinde Servis](/eklentiler/yerinde-servis) ve [Periyodik Bakım](/eklentiler/bakim) | Adreste servis, ziyaretler, takvim ve rota; bakım sözleşmeleri ve kendiliğinden açılan bakım işi (tek eklenti) |
 
-Eklenti listesi ve fiyatlar: [market.turaservis.com](https://market.turaservis.com)
+Eklenti listesi: [turaservis.com/eklentiler.html](https://turaservis.com/eklentiler.html)
 
 ## Birlikte çalışma {#birlikte}
 

@@ -116,7 +116,7 @@ export default defineConfig({
         sidebarMenuLabel: 'Menü',
         darkModeSwitchLabel: 'Görünüm',
         footer: {
-            message: 'Tura Servis · AGPLv3 · <a href="https://api.turaservis.com">API belgesi</a> · <a href="https://market.turaservis.com">Eklentiler</a>',
+            message: 'Tura Servis · AGPLv3 · <a href="https://api.turaservis.com">API belgesi</a> · <a href="https://turaservis.com/eklentiler.html">Eklentiler</a>',
             copyright: '© 2026 BS İnternet Hizmetleri',
         },
         socialLinks: [{ icon: 'github', link: 'https://github.com/bs-internet/turaservis' }],
