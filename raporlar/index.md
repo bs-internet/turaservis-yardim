@@ -5,7 +5,7 @@ Bu ay, Geçen ay, Bu yıl ya da tarih aralığı).
 
 | Rapor | Ne gösterir |
 |---|---|
-| **Özet** | Dönemde açılan, teslim edilen ve iptal edilen kayıtlar; ciro (dönemde teslim edilenlerin toplamı, KDV dahil ve hariç), tahsilat, ortalama teslim süresi, açık kayıt ve alacak; ödeme yöntemleri, sık arızalar, kategori ve marka dağılımı |
+| **Özet** | Dönemde açılan, teslim edilen ve iptal edilen kayıtlar; ciro (dönemde teslim edilenlerde müşterinin ödeyeceği tutar, KDV dahil ve hariç; garanti gibi ücretsiz kalemler düşülür), tahsilat, ortalama teslim süresi, açık kayıt ve alacak; ödeme yöntemleri, sık arızalar, kategori ve marka dağılımı |
 | **Kasa** | Dönemdeki tahsilatlar, yönteme göre (nakit, kart, havale / EFT) |
 | **Alacaklar** | Ödemesi tamamlanmamış (iptal edilmemiş) kayıtlar, müşteri telefonuyla; toplam alacak |
 
